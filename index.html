@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoTap — Chaque table devient une machine à avis 5 étoiles</title>
+<meta name="description" content="GoTap équipe votre commerce de plaques QR + NFC qui envoient vos clients directement laisser un avis Google en un geste. Sans app, sans friction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">Go<span class="brand-accent">Tap</span></a>
+    <a href="https://wa.me/21620851237?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20la%20plaque%20GoTap" class="btn-cta" target="_blank" rel="noopener">Nous contacter</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- PRODUCT HERO / ORDER -->
+  <section class="product-hero">
+    <div class="product-gallery">
+      <div class="gallery-main">
+        <img src="images/plaque-colore.png" alt="Plaque GoTap avis Google, QR code et NFC">
+      </div>
+      <div class="gallery-thumbs">
+        <img src="images/plaque-colore.png" alt="Plaque GoTap vue complète" class="thumb active">
+        <img src="images/plaque-colore-detail.png" alt="Détail QR et NFC de la plaque GoTap" class="thumb">
+      </div>
+    </div>
+
+    <div class="product-info">
+      <p class="eyebrow">Plaque Avis Google</p>
+      <h1>Plaque GoTap — QR Code + NFC</h1>
+      <p class="product-pitch">Vos clients scannent ou tapent leur téléphone, et laissent un avis Google en quelques secondes. Livrée déjà configurée pour votre commerce, prête à poser.</p>
+
+      <div class="price-block">
+        <span class="price-now">79 DT</span>
+        <span class="price-label">à l'unité</span>
+      </div>
+
+      <div class="tier-list">
+        <div class="tier">
+          <span class="tier-qty">1 plaque</span>
+          <span class="tier-price">79 DT</span>
+        </div>
+        <div class="tier">
+          <span class="tier-qty">2 plaques</span>
+          <span class="tier-price">70 DT <em>/ plaque</em></span>
+        </div>
+        <div class="tier">
+          <span class="tier-qty">3 plaques</span>
+          <span class="tier-price">60 DT <em>/ plaque</em></span>
+        </div>
+      </div>
+
+      <div class="badges">
+        <span class="badge">🚚 Livraison gratuite partout en Tunisie</span>
+        <span class="badge">✅ Configurée avant l'expédition</span>
+        <span class="badge">📱 Compatible tous les téléphones</span>
+      </div>
+
+      <form class="order-form" id="orderForm">
+        <h3>Commander maintenant</h3>
+        <div class="form-row">
+          <label for="ordName">Nom complet</label>
+          <input type="text" id="ordName" required placeholder="Votre nom">
+        </div>
+        <div class="form-row">
+          <label for="ordPhone">Téléphone</label>
+          <input type="tel" id="ordPhone" required placeholder="XX XXX XXX">
+        </div>
+        <div class="form-row">
+          <label for="ordAddress">Adresse de livraison</label>
+          <input type="text" id="ordAddress" required placeholder="Ville, adresse complète">
+        </div>
+        <div class="form-row">
+          <label for="ordQty">Quantité</label>
+          <select id="ordQty">
+            <option value="1">1 plaque — 79 DT</option>
+            <option value="2">2 plaques — 140 DT (70 DT/plaque)</option>
+            <option value="3">3 plaques — 180 DT (60 DT/plaque)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-order">Commander via WhatsApp — <span id="totalPrice">79 DT</span></button>
+        <p class="form-note">Paiement à la livraison. On vous confirme la commande sur WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- COMMENT CA MARCHE (interactive demo kept) -->
+  <section class="how" id="comment">
+    <p class="eyebrow center">Comment ça marche</p>
+    <h2 class="section-title center">Trois gestes, zéro friction</h2>
+
+    <div class="how-wrap">
+      <div class="how-steps">
+        <div class="how-step">
+          <span class="how-num">01</span>
+          <h3>Le client scanne ou tape</h3>
+          <p>QR code à l'ancienne, ou juste approcher son téléphone (NFC) — les deux fonctionnent sur la même plaque.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num">02</span>
+          <h3>Il atterrit sur votre page d'avis</h3>
+          <p>Directement sur l'écran "laisser un avis Google" de votre fiche — aucune app à installer.</p>
+        </div>
+        <div class="how-step">
+          <span class="how-num">03</span>
+          <h3>L'avis part en 10 secondes</h3>
+          <p>Moins de clics = moins d'abandon. Vos clients satisfaits laissent enfin l'avis promis.</p>
+        </div>
+      </div>
+
+      <div class="hero-demo">
+        <div class="demo-plaque" id="demoPlaque">
+          <div class="plaque-ripple" id="plaqueRipple"></div>
+          <div class="plaque-face">
+            <span class="plaque-g">G</span>
+            <span class="plaque-label">Votre avis compte</span>
+            <div class="plaque-qr"></div>
+          </div>
+          <button class="tap-btn" id="tapBtn">Tapez ici ↻</button>
+        </div>
+
+        <div class="demo-phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen" id="phoneScreen">
+            <div class="phone-state phone-idle" data-state="idle"><p>En attente d'un tap...</p></div>
+            <div class="phone-state phone-loading" data-state="loading">
+              <div class="spinner"></div>
+              <p>Ouverture de la page d'avis</p>
+            </div>
+            <div class="phone-state phone-review" data-state="review">
+              <p class="review-brand">Avis Google</p>
+              <div class="stars" id="phoneStars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+              <p class="review-done">✓ Avis publié</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <p class="eyebrow center">Questions fréquentes</p>
+    <h2 class="section-title center">Tout ce qu'on nous demande</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Le client a besoin d'une application ?</summary>
+        <p>Non. Le NFC et le QR sont lus nativement par tout smartphone récent, sans rien installer.</p>
+      </details>
+      <details>
+        <summary>La plaque est déjà configurée ?</summary>
+        <p>Oui, on la programme avec le lien de votre fiche avant l'envoi — vous n'avez qu'à la poser à réception.</p>
+      </details>
+      <details>
+        <summary>Je peux changer le lien plus tard ?</summary>
+        <p>Oui, à tout moment, gratuitement — contactez-nous sur WhatsApp et on met à jour la plaque à distance.</p>
+      </details>
+      <details>
+        <summary>Sur quelles surfaces la plaque fonctionne ?</summary>
+        <p>Verre, PVC, bois, comptoir — tout sauf les surfaces métalliques (aluminium, inox, fer), qui bloquent le NFC.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <h2>Prêt à récolter les avis que vous méritez ?</h2>
+    <p>Livraison gratuite partout en Tunisie, paiement à la livraison.</p>
+    <a href="#top" class="btn-primary">Commander ma plaque</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-brand">Go<span class="brand-accent">Tap</span></p>
+  <p>WhatsApp : 20 851 237</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
